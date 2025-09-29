@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-900">
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-white shadow-md z-10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">MyPortfolio</h1>
+      <div class="space-x-6">
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#skills" class="hover:text-blue-600">Skills</a>
+        <a href="#projects" class="hover:text-blue-600">Projects</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-r from-blue-500 to-purple-600 text-white">
+    <h1 class="text-5xl font-extrabold mb-4 animate-bounce">PHENETHE MAPEPE</h1>
+    <p class="text-xl mb-6">Mr | Msc Candidate,Bsc Computer Science</p>
+	<p class="text-xl mb-6">Certified Cyber (GRC)Professional,Security+ Certified</p>
+    <a href="#projects" class="px-6 py-3 bg-white text-blue-600 rounded-full font-semibold hover:bg-gray-200 transition">View My Work</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-5xl mx-auto py-16 px-4">
+    <h2 class="text-3xl font-bold text-center mb-6">About Me</h2>
+    <p class="text-lg text-center text-gray-700">
+      Phenethe Mapepe is a passionate and driven MSc Computer Science candidate with a strong academic foundation, holding a BSc in Computer Science. With professional experience as a Database Administrator, Phenethe has developed deep expertise in information security, database security, and cybersecurity.
+
+Equipped with a versatile skill set, Phenethe is proficient in cybersecurity, database administration, software development, information security analysis, and governance, risk, and compliance (GRC). This combination of technical knowledge and practical experience enables Phenethe to bridge the gap between system efficiency and organizational security.
+
+Phenethe’s career vision is to advance as a professional cybersecurity analyst and specialize in information security auditing, contributing to the development of secure digital infrastructures and protecting organizations from emerging cyber threats. </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="bg-gray-200 py-16 px-4">
+    <h2 class="text-3xl font-bold text-center mb-8">Skills</h2>
+    <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto text-center">
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-xl mb-2">Database Design</h3>
+        <p>Oracle, Mysql, Postgre</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-xl mb-2">Web Design</h3>
+        <p>Node.js, Express, php,JScript,</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-xl mb-2">Software Development</h3>
+        <p>Git, APIs, UI/UX, C#.Net</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="max-w-6xl mx-auto py-16 px-4">
+    <h2 class="text-3xl font-bold text-center mb-8">Projects</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-lg shadow hover:shadow-xl transition p-4">
+        <h3 class="text-xl font-semibold mb-2">Project One</h3>
+        <p class="text-gray-600 mb-3">Short description of the project.</p>
+        <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+      </div>
+      <div class="bg-white rounded-lg shadow hover:shadow-xl transition p-4">
+        <h3 class="text-xl font-semibold mb-2">Project Two</h3>
+        <p class="text-gray-600 mb-3">Short description of the project.</p>
+        <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+      </div>
+      <div class="bg-white rounded-lg shadow hover:shadow-xl transition p-4">
+        <h3 class="text-xl font-semibold mb-2">Project Three</h3>
+        <p class="text-gray-600 mb-3">Short description of the project.</p>
+        <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-blue-600 text-white py-16 px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+    <p class="mb-6">csmapepe@gmail.com</p>
+    <a href="mailto:your.email@example.com" class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-200 transition">Email Me</a>
+    <div class="mt-6 space-x-4">
+      <a href="https://linkedin.com/in/phenethe-mapepe-7383209b" class="hover:underline">LinkedIn</a>
+      <a href="https://github.com" class="hover:underline">GitHub</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-6 text-center">
+    <p>© 2025 Phenethe Mapepe. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
